@@ -1,0 +1,23 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ['./index.html', './src/**/*.{js,jsx,ts,tsx}'],
+  theme: {
+    extend: {
+      colors: {
+        pink: {
+          DEFAULT: '#D81B60',
+          light: '#f8e8ef',
+          dark: '#b5154f',
+        },
+        dark: '#1a1a1a',
+        mid: '#4a4a4a',
+        cream: '#f9f6f4',
+      },
+      fontFamily: {
+        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+        sans: ['"DM Sans"', 'sans-serif'],
+      },
+    },
+  },
+  plugins: [],
+}
